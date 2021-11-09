@@ -140,11 +140,21 @@
     \textbf{\Huge Naveen Babu Kasukurthi} \\ \vspace{5pt}
     \small \faPhone* \texttt{480.401.7431} \hspace{1pt} $|$
     \hspace{1pt} \faEnvelope \hspace{2pt} \texttt{kasukurthinaveeb@gmail.com} \hspace{1pt} $|$ 
-    \hspace{1pt} \faLinkedIn \hspace{2pt} \texttt{https://www.linkedin.com/in/naveenbabukasukurthi/} \hspace{1pt} $|$
-    \hspace{1pt} \faMapMarker* \hspace{2pt}\texttt{San Diego}
+    \hspace{1pt} \faLinkedin \hspace{2pt} \href{https://www.linkedin.com/in/naveenbabukasukurthi/}{\myuline {linkedin.com/in/naveenbabukasukurthi}}} \hspace{1pt} $|$
+    \hspace{1pt} \faMapMarker* \hspace{2pt}\texttt{San Diego,CA}
     \\ \vspace{-3pt}
 \end{center}
-
+%-----------EDUCATION-----------
+\section {EDUCATION}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Arizona State university}{Aug. 2018 -- May. 2020}
+      {Master of Science in Electrical Engineering - Tempe, AZ}{GPA: 3.9/4}
+    \resumeSubheading
+      {Sastra University}{Aug. 2013 -- May. 2017}
+      {Bachelor of Technology in Electronics and  Communication Engineering - Thanjavur, India}{GPA - 3.7/4}
+  \resumeSubHeadingListEnd
+%
 %-----------EXPERIENCE-----------
 \section{WORK EXPERIENCE}
   \resumeSubHeadingListStart
@@ -153,45 +163,51 @@
       {Mixed Signal IP Product Engineer}{July. 2020 -- Present}
       {Qualcomm Inc. }{San Diego, CA}
       \resumeItemListStart
-        \resumeItem{Grew channel to \textbf{60k subscribers in 1.5 years}; created 80+ videos on tech and productivity}
-        \resumeItem{Conducted A/B testing on titles and thumbnails; \textbf{increased video impressions by 2.5M} in 3 months}
-         \resumeItem{Designed a Notion workflow to streamline video production and roadmapping; boosted productivity by 20\%}
-        \resumeItem{\textbf{Partnered with brands like Skillshare and Squarespace} to expand their outreach via sponsorships}
-        \resumeItem{\textbf{Highlights}:
-            \href{https://www.youtube.com/watch?v=HhWUjp5pD0g}{\myuline {The Problem with Productivity Apps}}, \href{https://www.youtube.com/watch?v=ms4cWMsOITs}{\myuline {Obsidian App Review}},
-            \href{https://www.youtube.com/watch?v=PkDbkyIR44w}{\myuline {Not-So-Minimal Desk Setup}}}
+        \resumeItem{Responsible for bench characterization/performance evaluation of Analog/Mixed Signal IP used in Qualcomm's MSM/MDM chipsets - Developed cost efficient test programs in collabration with ATE engineers on Verigy-93k.}
+        \resumeItem{Served as main POC between design/test/SW/systems/FA teams as products move from design to production.}
+        \resumeItem{Created Validation/Char plan reports - Supported Silicon/Hardware related debugs using suite of NI tools. }
+        \resumeItem{Responsible for driving continuous improvement in product quality based on business needs while reducing costs.}
+        \resumeItem{Worked with test chip engineering team to qualify new products/ processes ind addition to production programs.  }
+        \resumeItem{Worked with Application/Failure analysis engineers to support identifying the root causes of customer returns. }
+        \resumeItem{Hands on experience using various lab equipment - Spectrum Analyzers, Oscilloscopes, multimeters and supplies.}
       \resumeItemListEnd
 
     \resumeSubheading
       {AMS Intern}{May. 2019 -- Aug. 2019}
       {NXP Semiconductors}{Chandler, AZ}
       \resumeItemListStart
-        \resumeItem{\textbf{Led front-end development} of a dashboard to process 50k blood samples and detect early-stage cancer}
-        \resumeItem{Rebuilt a Quality Control product with input from 20 cross-functional stakeholders, \textbf{saving \$1M annually}}
-        \resumeItem{Spearheaded product development of a new lab workflow tool, leading to a 40\% increase in efficiency; \\ shadowed 10 core users, iterated on design docs, and implemented the solution with one engineer}
-
+        \resumeItem{Benchmarked a new verification IP with their current solution, Idea is to use a common solution across various business lines - Gained experience developing VerilogAMS Models and using simvision/UVM environment}
+        \resumeItem{Debugged and improved their existing workflow tool - Leading to 30\% increase in efficiency - Learned SKILL scripting}
     \resumeItemListEnd
 
     \resumeSubheading
       {Associate Engineer}{Jun. 2017 -- July. 2018}
       {Rockwell Collins}{Hyderabad, India}
       \resumeItemListStart
-        \resumeItem{Worked on the Search Customer Experience Team; \textbf{received a return offer} for a full-time position}
-        \resumeItem{\textbf{Shipped a new feature to 2M+ users} to improve the search experience for movie series-related queries}
-        \resumeItem{Built a back-end database service in Java and implemented a front-end UI to support future changes}
+        \resumeItem{Part of Flight Displays software development team - Designed/Modeled Flight Instrumentation and Display window manager features - Developed test procedures in python for running automated tests against software requirements }
+        \resumeItem{Performed SCA/MIL/SIL/Integration Testing/Peer reviews of SW artifacts to attain level-A software quality complying DO178B standards. Worked in an Agile environment with a team of 12 people - Responsible for sprint planning. }
       \resumeItemListEnd
 
     \resumeSubheading
-      {Undergrad Engineering Intern}{Dec. 2016 -- Jun. 2017}
+      {Undergrad Engineering Intern}{Dec. 2016 -- May. 2017}
       {Rockwell Collins}{Hyderabad, India}
       \resumeItemListStart
-        \resumeItem{Worked on the Search Customer Experience Team; \textbf{received a return offer} for a full-time position}
-        \resumeItem{\textbf{Shipped a new feature to 2M+ users} to improve the search experience for movie series-related queries}
-        \resumeItem{Built a back-end database service in Java and implemented a front-end UI to support future changes}
+        \resumeItem{Interned in Rockwell Collins-Displays, software Development team - Converted my internship into a Full time offer.}
       \resumeItemListEnd
   \resumeSubHeadingListEnd
 
 
+
+%-----------PROGRAMMING SKILLS-----------
+\section{SKILLS}
+ \begin{itemize}[leftmargin=0in, label={}]
+    \small{\item{
+     \textbf{Tools}     {: Cadence(Virtuoso,ADE), Labview, TestStand, Matlab, Simulink, Simvision}\vspace{2pt} \\
+     \textbf{Languages} {: Python, C, Verilog-A, System verilog, perl }\vspace{2pt} \\
+     \textbf{Data Processing Tools}     {: Ms-Excel, TIBCO Spotfire, Tableau}\vspace{2pt} \\
+
+    }}
+ \end{itemize}
 %-----------PROJECTS-----------
 
 \section{ACADEMIC PROJECTS}
@@ -218,32 +234,6 @@
           \resumeItemListEnd
           
     \resumeSubHeadingListEnd
-
-
-
-%-----------EDUCATION-----------
-\section {EDUCATION}
-  \resumeSubHeadingListStart
-    \resumeSubheading
-      {Arizona State university}{Aug. 2018 -- May. 2020}
-      {Master of Science in Electrical Engineering - Tempe, AZ}{GPA: 3.9/4}
-    \resumeSubheading
-      {Sastra University}{Aug. 2013 -- May. 2017}
-      {Bachelor of Technology in Electronics and  Communication Engineering - Thanjavur, India}{GPA - 3.7/4}
-  \resumeSubHeadingListEnd
-
-
-%
-%-----------PROGRAMMING SKILLS-----------
-\section{SKILLS}
- \begin{itemize}[leftmargin=0in, label={}]
-    \small{\item{
-     \textbf{Tools}     {: Cadence(Virtuoso,ADE), Labview, TestStand, Matlab, Simulink, Simvision}\vspace{2pt} \\
-     \textbf{Languages} {: Python, C, Verilog-A, System verilog, perl }\vspace{2pt} \\
-     \textbf{Data Processing Tools}     {: Ms-Excel, TIBCO Spotfire, Tableau}\vspace{2pt} \\
-
-    }}
- \end{itemize}
 
 
 %-------------------------------------------
